@@ -24,4 +24,24 @@ public class Video
     {
         return _comments.Count;
     }
+
+    public List<Comment> GetComments()
+    {
+        return _comments;
+    }
+
+    public string GetTitle()
+    {
+        return _title;
+    }
+
+    public string GetAuthor()
+    {
+        return _author;
+    }
+
+    public int GetLength()
+    {
+        return _length;
+    }
 }

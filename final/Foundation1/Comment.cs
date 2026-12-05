@@ -8,4 +8,9 @@ public class Comment
         _commenterName = name;
         _commentText = text;
     }
+
+    public string GetCommentInfo()
+    {
+        return $"{_commenterName}: {_commentText}";
+    }
 }
