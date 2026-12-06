@@ -21,6 +21,12 @@ class Order
         {
             total += product.GetTotalCost();
         }
+
+        if (_customer.IsInUSA())
+            total += 5;
+        else
+            total += 35;
+
         return total;
     }
 
@@ -30,7 +36,7 @@ class Order
 
         foreach (Product product in _products)
         {
-            label += $"{product.GetName()} - {product.GetProductID()}\n";                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+            label += $"\n{product.GetName()} - ID: {product.GetProductID()}";                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
         }
         return label;
     }
