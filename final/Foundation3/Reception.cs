@@ -1,4 +1,4 @@
-class Reception
+class Reception : BaseEvent
 {
     
 }

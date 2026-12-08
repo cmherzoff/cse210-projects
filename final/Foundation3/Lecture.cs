@@ -1,4 +1,4 @@
-class Lecture
+class Lecture : BaseEvent
 {
     
 }

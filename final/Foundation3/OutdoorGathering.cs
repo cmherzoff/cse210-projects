@@ -1,4 +1,4 @@
-class OutdoorGathering
+class OutdoorGathering : BaseEvent
 {
     
 }
