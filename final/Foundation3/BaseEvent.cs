@@ -17,20 +17,16 @@ class BaseEvent
 
     public string GetStandardDetails()
     {
-        return $"{_title} | {_date} | {_time} | {_address.GetAddress()}";
+        return $"{_title} | {_description} | {_date} | {_time} | {_address.GetAddress()}";
     }
 
-    public string GetFullDetails()
+    public virtual string GetFullDetails()
     {
-        return $"{GetStandardDetails()} | {_description}";
-
-
-
-
+        return GetStandardDetails();
     }
 
     public string GetShortDescription()
     {
-        
+        return $"{GetType().Name} | {_title} | {_date};";
     }
 }
